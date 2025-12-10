@@ -1,0 +1,2 @@
+# Predicting-Music-Genre-and-Popularity-from-Audio-Features-A-Benchmarking-Study
+This project evaluates how well machine learning models can predict a song’s genre and popularity using only audio-derived features, simulating a cold-start scenario for streaming platforms. Using real-world descriptors, we benchmark classic models and a multi-task neural network to compare single- vs. multi-task performance.
